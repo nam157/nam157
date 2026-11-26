@@ -40,7 +40,7 @@ class NamNguyen:
 <div align="center">
 
 ![Years](https://img.shields.io/badge/Experience-5%2B%20years-36BCF7?style=for-the-badge)
-![Companies](https://img.shields.io/badge/Companies-6-0A66C2?style=for-the-badge)
+![Companies](https://img.shields.io/badge/Companies-5-0A66C2?style=for-the-badge)
 ![Domains](https://img.shields.io/badge/Domains-CV%20%7C%20LLM%20%7C%20Medical%20%7C%20OCR-76B900?style=for-the-badge)
 
 </div>
