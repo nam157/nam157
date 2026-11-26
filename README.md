@@ -23,6 +23,7 @@
 class NamNguyen:
     role       = ["AI Product Manager", "AI Lead", "Software Architect"]
     location   = "Aalborg, Denmark 🇩🇰  |  From Vietnam 🇻🇳"
+    company    = "Softdreams — Head of Department, Computer Vision"
     team       = "Leading 20+ engineers (cross-functional)"
     focus      = ["Agentic AI", "Computer Vision", "Digital Transformation"]
     domains    = ["Banking & eKYC", "Smart Camera", "Medical AI", "Enterprise OCR"]
@@ -34,13 +35,44 @@ class NamNguyen:
 
 ---
 
-## 💼 Experience & Roles
+## 💼 Experience
 
-| 🏢 Company / Org | 🎯 Role | 📌 Highlights |
+<div align="center">
+
+![Years](https://img.shields.io/badge/Experience-5%2B%20years-36BCF7?style=for-the-badge)
+![Companies](https://img.shields.io/badge/Companies-6-0A66C2?style=for-the-badge)
+![Domains](https://img.shields.io/badge/Domains-CV%20%7C%20LLM%20%7C%20Medical%20%7C%20OCR-76B900?style=for-the-badge)
+
+</div>
+
+### 🏢 Softdreams · *Full-time · 3 yrs 5 mos · Hà Nội*
+
+| 🎯 Role | 📅 Period | 📌 Highlights |
 |:--|:--|:--|
-| **DXTech** | AI Lead · Software Architect · Technical Lead | Lead 8–23 engineers end-to-end · Agentic AI, Camera AI, eKYC for national banks · 🏆 *Outstanding Employee 2023* |
-| **eCOM** | Product & Brand Builder | Digital identity & future-ready AI automation brand |
-| **FPT Digital Processing Services** | Data Science Scholar | 🎓 Data Science Scholarship |
+| **Head of Department – Computer Vision** | Mar 2025 – Aug 2026 | End-to-end delivery of **eVision AI Camera Surveillance** & **Enterprise Chatbot (RAG/LLM)**: discovery → SOW → PoC/Pilot → production · Architecture: RTSP/DeepStream, RabbitMQ/Kafka, face recognition & eKYC, MinIO/S3, Qdrant + Elasticsearch with OpenAI/Ollama · Built upskilling programs (Agile, System Design, MLOps/CI/CD, Cloud & Security) |
+| **AI Lead** | Apr 2024 – Aug 2026 | Led a 7-member AI team · Spearheaded **eVision** real-time surveillance · Optimized **eFace** & **eKYC** accuracy · Message-broker architecture · Mentored junior / fresher / intern engineers |
+| **AI Engineer** | Apr 2023 – Mar 2024 | Face recognition & **anti-spoofing** · Core **OCR** for ID cards, passports, credit cards (eKYC) · Fake-document detection · 🏆 *Exemplary Employee* |
+
+### 🧩 Other Experience
+
+| 🏢 Company | 🎯 Role | 📅 Period | 📌 Highlights |
+|:--|:--|:--|:--|
+| **Javis Enterprise** 🇯🇵 | AI Developer · *Freelance, Remote* | Dec 2025 – Jul 2026 | AI **depression screening & scoring** for the Japanese market · Real-time **vehicle detection, tracking & counting** for parking lots in Japan |
+| **Novodan** | Machine Learning Engineer · *Freelance, Remote* | Oct 2022 – Jun 2026 | **Liver cancer diagnosis** based on LI-RADS · CT/MRI imaging pipelines · Fusing imaging with biochemical & lab data |
+| **TDT Asia** | AI Engineer · *Full-time* | May 2022 – Apr 2023 | **Lung cancer detection** from chest X-ray · **Social Listening** platform with NLP sentiment, topic & trend analysis |
+| **Quy Nhon AI Research & Application Center** | AI Engineer · *Full-time, Remote* | Nov 2021 – Apr 2022 | Multilingual **OCR** for Vietnamese 🇻🇳 & Japanese 🇯🇵 · Document layout analysis · Table detection & structure recognition |
+
+```mermaid
+timeline
+    title Career Journey
+    2021 : Quy Nhon AI Center – AI Engineer (OCR)
+    2022 : TDT Asia – AI Engineer (Medical AI, NLP)
+         : Novodan – ML Engineer (Liver cancer AI)
+    2023 : Softdreams – AI Engineer (eKYC, Face, OCR)
+    2024 : Softdreams – AI Lead (eVision)
+    2025 : Softdreams – Head of Computer Vision
+         : Javis Enterprise – AI Developer (Japan)
+```
 
 ---
 
@@ -142,6 +174,7 @@ class NamNguyen:
 ## 🧭 Leadership & Product
 
 - 👥 **Team Leadership** — lead & mentor engineering teams of **8–23** members across the full SDLC
+- 📦 **Delivery** — discovery → SOW/SLA → PoC/Pilot → production & operations
 - 🗺️ **Product Strategy** — technical roadmaps, stakeholder communication, banking & enterprise security compliance
 - 🌱 **Branding** — building **eCOM**: digital identity & AI automation
 
